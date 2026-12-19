@@ -1,0 +1,272 @@
+{
+ "label": "fixture",
+ "prompt_version": "v2-seconds",
+ "entries": {
+  "gemini-flash-lite": {
+   "t1": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t2": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t3": {
+    "status": "unavailable (provider)",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": []
+   },
+   "t4": {
+    "status": "verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t5": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t6": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   }
+  },
+  "claude-haiku-5-5": {
+   "t1": {
+    "status": "verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t2": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t3": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t4": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t5": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t6": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t7": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.001,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   }
+  },
+  "claude-sonnet-5-5": {
+   "t1": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t2": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t3": {
+    "status": "verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t4": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   },
+   "t5": {
+    "status": "not verified",
+    "success": false,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": false
+   },
+   "t7": {
+    "status": "verified",
+    "success": true,
+    "called": true,
+    "cost": {
+     "usd": 0.01,
+     "todo": [],
+     "free": false
+    },
+    "answer": "x",
+    "citations": [],
+    "answerVerified": true
+   }
+  }
+ }
+}

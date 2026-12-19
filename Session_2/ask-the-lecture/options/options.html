@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture Lens · Ask — Settings</title>
+  <link rel="stylesheet" href="../sidepanel/panel.css">
+  <style>
+    body { max-width: 560px; margin: 0 auto; padding: 24px 16px; display: block; height: auto; }
+    h1 { font-size: 20px; margin: 0 0 4px; }
+    label.f { display: block; margin: 16px 0 0; font-weight: 600; }
+    label.f input, label.f select { display: block; width: 100%; margin-top: 6px; padding: 8px 10px; font-weight: 400;
+      border: 1px solid var(--line); border-radius: 8px; background: var(--card); max-width: none; }
+    .note { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+    #msg { margin-left: 12px; color: var(--muted); }
+    .actions { margin-top: 24px; display: flex; align-items: center; }
+  </style>
+</head>
+<body>
+  <h1>Lecture Lens · Ask — Settings</h1>
+  <p class="note">When you press <strong>Ask</strong>, the video's transcript and your question are sent to the AI provider you pick below. Nothing is sent before that.</p>
+
+  <label class="f" for="model">Model
+    <select id="model"></select>
+  </label>
+
+  <p class="note">The <strong>Ladder</strong> tries Gemini Flash-Lite first, then Claude Haiku, then Claude Sonnet, and moves up only if an answer fails the checks (after its retry) or a provider is unavailable. It may therefore send the transcript to both Google and Anthropic, and it needs both keys to use every rung (a rung without a key is skipped).</p>
+
+  <label class="f" for="anthropicKey">Anthropic key (for Claude)
+    <input id="anthropicKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…">
+  </label>
+  <label class="f" for="geminiKey">Gemini key (for Gemini Flash)
+    <input id="geminiKey" type="password" autocomplete="off" spellcheck="false" placeholder="AIza…">
+  </label>
+  <fieldset class="f" style="border:1px solid #ccc;border-radius:6px;padding:8px 10px;margin:14px 0">
+    <legend>Chaos mode (for demos and testing)</legend>
+    <label class="note"><input id="chaosOn" type="checkbox"> On: corrupt the FIRST reply on purpose, so you can watch the checks catch it. The retry is never corrupted.</label>
+    <label class="f" for="chaosKind">What to break
+      <select id="chaosKind"></select>
+    </label>
+  </fieldset>
+  <p class="note">Keys are saved in plain text in <code>chrome.storage.local</code> on this Mac. That is fine for a personal extension, but don't use a key you can't afford to lose, and never share a screenshot of this page with the key showing.</p>
+
+  <div class="actions">
+    <button id="save" type="button">Save</button>
+    <label class="note" style="margin-left:16px"><input id="show" type="checkbox"> Show keys</label>
+    <span id="msg" role="status"></span>
+  </div>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

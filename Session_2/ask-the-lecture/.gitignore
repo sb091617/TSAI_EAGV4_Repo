@@ -1,0 +1,11 @@
+*.txt
+.env
+.DS_Store
+results/*.json
+
+# Benchmark: your exported transcripts and the fake dry-run output stay on this Mac
+bench/transcripts/
+bench/dry-run/
+
+# Benchmark smoke-test output (kept on this Mac, not committed)
+bench/results-smoke.*

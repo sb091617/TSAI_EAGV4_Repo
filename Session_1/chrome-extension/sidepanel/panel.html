@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture Lens</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <div class="titlewrap">
+      <h1>Lecture Lens</h1>
+      <div id="greet" class="greet"></div>
+    </div>
+    <select id="lang" hidden aria-label="Transcript language"></select>
+    <button id="gear" type="button" class="ghost icon" aria-label="Settings" title="Settings">⚙</button>
+  </header>
+
+  <!-- One gentle card at a time: tricky-spot prompt, revisit, welcome back -->
+  <div id="cards" class="cards" hidden></div>
+
+  <!-- Tabs + the "+ Note" button, shown on a watch page -->
+  <nav id="tabs" class="tabs" hidden>
+    <div class="seg" role="tablist">
+      <button id="tabSearch" type="button" role="tab" aria-selected="true">Search</button>
+      <button id="tabNotes" type="button" role="tab" aria-selected="false">Notes <span id="noteCount"></span></button>
+    </div>
+    <button id="addNote" type="button">+ Note</button>
+  </nav>
+
+  <!-- Search tab (also shows transcript status messages) -->
+  <section id="paneSearch" class="pane">
+    <div id="state" class="state" hidden>
+      <p id="stateText"></p>
+      <button id="retry" type="button" hidden>Try again</button>
+    </div>
+    <main id="tool" hidden>
+      <div id="langInfo" class="langinfo" hidden></div>
+      <div class="seg scope" role="group" aria-label="Search scope">
+        <button id="scopeThis" type="button" aria-pressed="true">This video</button>
+        <button id="scopeAll" type="button" aria-pressed="false">All lectures</button>
+      </div>
+      <input id="q" type="search" placeholder="Search the transcript…" autocomplete="off" spellcheck="false" aria-label="Search the transcript">
+      <canvas id="heat" class="heat" hidden role="img" aria-label="Where matches and tricky spots are in the video. Click to jump."></canvas>
+      <div id="legend" class="legend" hidden><i class="dot match"></i> matches <i class="dot warm"></i> rewatched spots</div>
+      <div id="meta" class="meta" aria-live="polite"></div>
+      <div id="more" class="more" hidden><span id="moreText"></span> <button id="showAll" type="button">Show all</button></div>
+      <ol id="results" class="results"></ol>
+    </main>
+  </section>
+
+  <!-- Notes tab -->
+  <section id="paneNotes" class="pane notes" hidden>
+    <div id="composer" class="composer" hidden>
+      <label for="noteText" id="composerLabel"></label>
+      <textarea id="noteText" rows="3" placeholder="Write a note…"></textarea>
+      <div class="row">
+        <span class="hint">Enter saves · Shift+Enter new line · Esc cancels</span>
+        <button id="noteCancel" type="button" class="ghost">Cancel</button>
+        <button id="noteSave" type="button">Save</button>
+      </div>
+    </div>
+    <p id="noteMsg" class="notemsg" role="alert" hidden></p>
+    <p id="noteEmpty" class="state">Nothing pinned yet. Press “+ Note” to save a moment you want to remember.</p>
+    <ol id="noteList" class="notelist"></ol>
+    <div class="row exportrow">
+      <button id="exportOne" type="button" class="ghost small">Export notes</button>
+      <button id="exportAll" type="button" class="ghost small">Export all</button>
+    </div>
+  </section>
+
+  <!-- Settings -->
+  <section id="paneSettings" class="pane settings" hidden>
+    <h2>Settings</h2>
+    <label class="field">Your name <span class="hint">(optional, for a friendly greeting)</span>
+      <input id="setName" type="text" maxlength="40" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="field">Accent colour
+      <div id="swatches" class="swatches" role="radiogroup" aria-label="Accent colour">
+        <button type="button" class="sw" data-c="blue" role="radio" aria-label="Blue"></button>
+        <button type="button" class="sw" data-c="violet" role="radio" aria-label="Violet"></button>
+        <button type="button" class="sw" data-c="teal" role="radio" aria-label="Teal"></button>
+        <button type="button" class="sw" data-c="rose" role="radio" aria-label="Rose"></button>
+        <button type="button" class="sw" data-c="green" role="radio" aria-label="Green"></button>
+      </div>
+    </div>
+    <details class="help">
+      <summary>Having trouble?</summary>
+      <ul>
+        <li><strong>First try:</strong> click Reload on the extension at <code>chrome://extensions</code>, then reload the YouTube tab, then press <em>Try again</em> in the panel.</li>
+        <li><strong>“No captions”:</strong> the video genuinely has none (not even automatic ones). That's expected, not a bug. Notes still work.</li>
+        <li><strong>Shorts and live streams</strong> aren't supported. Open a normal video, or wait for the live stream to end.</li>
+        <li><strong>An ad is playing:</strong> wait for it to finish, then press <em>Try again</em>.</li>
+        <li><strong>Signed out, age-restricted or members-only videos:</strong> YouTube may hide the transcript. Sign in (and confirm your age or membership) and reload.</li>
+        <li><strong>Ad blockers or other YouTube extensions</strong> can hide the transcript panel Lecture Lens reads. Try turning them off for youtube.com.</li>
+        <li><strong>Incognito:</strong> turn on “Allow in Incognito” for Lecture Lens at <code>chrome://extensions</code>.</li>
+        <li><strong>YouTube changed its layout:</strong> press <em>Try again</em>. If it keeps failing, report it with the red line from the page console (right-click → Inspect → Console, look for “[Lecture Lens]”).</li>
+        <li><strong>Still stuck or storage full:</strong> use <em>Clear my data</em> below (this removes your notes and saved lectures).</li>
+      </ul>
+    </details>
+    <p id="storageInfo" class="hint"></p>
+    <p class="hint">Everything lives on this computer only. Nothing is ever sent anywhere.</p>
+    <div class="row">
+      <button id="previewRevisit" type="button" class="ghost small">Preview revisit card</button>
+      <button id="resetName" type="button" class="ghost small">Reset name prompt</button>
+      <span class="hint">Demo only. Notes and saved lectures stay.</span>
+    </div>
+    <div class="row">
+      <button id="clearData" type="button" class="ghost danger">Clear my data</button>
+      <span class="hint" id="clearMsg"></span>
+    </div>
+    <div class="row"><button id="settingsBack" type="button">Done</button></div>
+  </section>
+
+  <footer id="hints" class="hints" hidden>
+    <span id="hintText"></span>
+    <button id="changeKeys" type="button" class="ghost" title="Opens chrome://extensions/shortcuts">Change</button>
+  </footer>
+
+  <script src="logic.js"></script>
+  <script src="search.js"></script>
+  <script src="data.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

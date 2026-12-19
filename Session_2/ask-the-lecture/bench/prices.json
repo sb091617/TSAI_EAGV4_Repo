@@ -1,0 +1,39 @@
+{
+  "currency": "USD",
+  "unit": "per million tokens",
+  "asOf": "2026-12-18",
+  "source": "Anthropic pricing docs, as given by the user on 2026-12-18. Anything marked TODO verify has NOT been checked and has no number on purpose.",
+  "models": {
+    "claude-haiku-5-5": {
+      "tiers": [
+        { "upToPromptTokens": 100000, "input": 0.10, "output": 0.50 },
+        { "upToPromptTokens": null, "input": 0.50, "output": 2.50 }
+      ],
+      "tierBasis": "input + cache read + cache write tokens of one call",
+      "cacheRead": "TODO verify",
+      "cacheWriteMultiplier": 1.25,
+      "cacheWriteNote": "1.25 x that tier's input price (5-minute cache)"
+    },
+    "claude-sonnet-5-5": {
+      "tiers": [{ "upToPromptTokens": null, "input": 2.00, "output": 10.00 }],
+      "cacheRead": 0.10,
+      "cacheWriteMultiplier": 1.25,
+      "cacheWriteNote": "1.25 x input price (5-minute cache)"
+    },
+    "gemini-flash-lite": {
+      "freeTier": true,
+      "note": "$0 (free tier)",
+      "listPrice": "TODO verify"
+    },
+    "gemini-flash": {
+      "freeTier": true,
+      "note": "$0 (free tier)",
+      "listPrice": "TODO verify"
+    }
+  },
+  "inrPerUsd": {
+    "rate": 92.3046,
+    "date": "2026-12-18 04:08 UTC",
+    "source": "Xe mid-market rate, https://www.xe.com/currencyconverter/convert/?Amount=1&From=USD&To=INR (informational, not a bank rate)"
+  }
+}

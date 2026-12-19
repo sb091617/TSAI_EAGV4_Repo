@@ -1,0 +1,2131 @@
+{
+ "schema": 1,
+ "label": "after",
+ "prompt_version": "v2-seconds",
+ "meta": {
+  "dryRun": false,
+  "startedAt": "2026-12-18T15:27:18.427Z",
+  "updatedAt": "2026-12-18T15:32:42.631Z",
+  "n": 1,
+  "timezone": "Asia/Kolkata",
+  "videos": {
+   "A": "zduSFxRajkE",
+   "B": "DL9uJKqugjc"
+  },
+  "models": [
+   {
+    "id": "claude-haiku-5-5",
+    "label": "Claude Haiku 5.5",
+    "provider": "anthropic",
+    "apiModel": "claude-haiku-5-5",
+    "effort": "output_config.effort \"low\"",
+    "maxTokens": 4000
+   },
+   {
+    "id": "claude-sonnet-5-5",
+    "label": "Claude Sonnet 5.5",
+    "provider": "anthropic",
+    "apiModel": "claude-sonnet-5-5",
+    "effort": "output_config.effort \"low\"",
+    "maxTokens": 4000
+   },
+   {
+    "id": "gemini-flash-lite",
+    "label": "Gemini Flash-Lite",
+    "provider": "google",
+    "apiModel": "gemini-3.5-flash-lite",
+    "effort": "thinkingLevel \"MINIMAL\"",
+    "maxTokens": 4000,
+    "geminiStep": "responseJsonSchema"
+   }
+  ],
+  "limits": {
+   "timeoutMs": 120000,
+   "idleMs": 30000
+  },
+  "geminiPauseSeconds": 7,
+  "warmup": {
+   "claude-haiku-5-5": {
+    "status": "answer not verified (ignored)",
+    "cacheRead": 48994,
+    "cacheWritten": 48994
+   },
+   "claude-sonnet-5-5": {
+    "status": "ok",
+    "cacheRead": 0,
+    "cacheWritten": 48994
+   },
+   "gemini-flash-lite": {
+    "status": "ok",
+    "cacheRead": 0,
+    "cacheWritten": 0
+   }
+  },
+  "waitsSummary": {
+   "pause wait": 11,
+   "503 wait": 4
+  },
+  "claudeSchema": "on"
+ },
+ "entries": {
+  "claude-haiku-5-5": {
+   "a1": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.102,
+    "firstAnswerSeconds": 1.322,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The GPT-2 vocabulary has 50,257 tokens. The lecture explains that there are 256 raw byte tokens and OpenAI did 50,000 merges, which gives 50,256, and the 50,257th token is one special token called end of text used to delimit documents.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4724,
+      "quote": "the length of this is 50257"
+     },
+     {
+      "start_seconds": 4756,
+      "quote": "there are 256 raw bite token"
+     },
+     {
+      "start_seconds": 4772,
+      "quote": "opena actually did 50,000 merges so those become the other tokens"
+     },
+     {
+      "start_seconds": 4780,
+      "quote": "there is basically one special"
+     },
+     {
+      "start_seconds": 4789,
+      "quote": "this token is used to delimit documents"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49033,
+      "output": 264,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49033,
+     "output": 264,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a1",
+    "at": "2026-12-18T15:27:30.185Z",
+    "cost": {
+     "usd": 0.00013590000000000002,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "a2": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.376,
+    "firstAnswerSeconds": 0.995,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "In the lecture's example, the same content takes 116 tokens in JSON and 99 tokens in YAML, so YAML is more token-efficient.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 7779,
+      "quote": "the Json is 116 and the yaml is 99"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49026,
+      "output": 112,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49026,
+     "output": 112,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a2",
+    "at": "2026-12-18T15:27:31.574Z",
+    "cost": {
+     "usd": 0.0000592,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "a3": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.712,
+    "firstAnswerSeconds": 1.389,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "According to the lecture, the token comes from the tokenizer training data, where the Reddit username 'SolidGoldMagikarp' appeared often enough to be merged into a single dedicated token. That string was not present in the language model's own training set, so that token's embedding row was never updated and stayed at its random initialization. When the token is used at test time, it feeds untrained vectors into the Transformer, producing undefined, out-of-distribution behavior.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 7621,
+      "quote": "what's happening here is that sold gold Magikarp if you actually dig into it is a Reddit user"
+     },
+     {
+      "start_seconds": 7701,
+      "quote": "never occurs that token never appears in the training set for the actual language model later"
+     },
+     {
+      "start_seconds": 7708,
+      "quote": "it's initialized at random in the beginning of optimization then you have forward backward passes and updates"
+     },
+     {
+      "start_seconds": 7731,
+      "quote": "evoke this token then you're basically plucking out a row of the embedding table that is completely untrained"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49029,
+      "output": 353,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49029,
+     "output": 353,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a3",
+    "at": "2026-12-18T15:27:34.290Z",
+    "cost": {
+     "usd": 0.00018,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "a4": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 19.276,
+    "firstAnswerSeconds": 1.251,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture says the model can't count the L's because \"default style\" is a single token, so the model sees one chunk rather than individual letters. The speaker notes the model thought there were three L's when there are actually four, and says this is a spelling-type weakness caused by how characters are chunked into tokens.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 6737,
+      "quote": "that default style turns out to be a single individual token"
+     },
+     {
+      "start_seconds": 6761,
+      "quote": "it doesn't actually know how many L's are in there it thinks there are three and actually there are four"
+     },
+     {
+      "start_seconds": 6730,
+      "quote": "these characters are chunked up into tokens and some of these tokens are actually fairly long"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49029,
+      "output": 245,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49029,
+     "output": 245,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a4",
+    "at": "2026-12-18T15:27:53.569Z",
+    "cost": {
+     "usd": 0.000126,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "a5": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.841,
+    "firstAnswerSeconds": 1.626,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover Google's WordPiece tokenizer or how it differs from BPE. It only discusses byte pair encoding (BPE) and SentencePiece, which Llama uses.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49033,
+      "output": 95,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49033,
+     "output": 95,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a5",
+    "at": "2026-12-18T15:27:55.415Z",
+    "cost": {
+     "usd": 0.0000514,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "b6": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.984,
+    "firstAnswerSeconds": 1.836,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "He says he has 369 students in the program.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 3449,
+      "quote": "I have 369 students in this program going there downloading everything"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46790,
+      "output": 78,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 46756
+     }
+    ],
+    "tokens": {
+     "input": 46790,
+     "output": 78,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 46756
+    },
+    "model": "claude-haiku-5-5",
+    "task": "b6",
+    "at": "2026-12-18T15:27:57.405Z",
+    "cost": {
+     "usd": 0.0058869,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b7": {
+    "status": "verified",
+    "success": false,
+    "failReasons": [
+     "found_in_video is false, expected true",
+     "no citation inside 2460-2486 (plus or minus 20 s)"
+    ],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.091,
+    "firstAnswerSeconds": 1.706,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover this. The speaker's favourite git command is mentioned as 'git diff' (the transcript says 'my favorite command is G diff'), but nothing about 'Rohan' appears in the transcript, so I cannot confirm the person or the reason.",
+    "found_in_video": false,
+    "confidence": "medium",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46782,
+      "output": 120,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46782,
+     "output": 120,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "b7",
+    "at": "2026-12-18T15:27:59.500Z",
+    "cost": {
+     "usd": 0.0000626,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "b8": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.659,
+    "firstAnswerSeconds": 1.739,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "Tuples exist because they are immutable and super fast. Lists are mutable, so you can add and change items later. A tuple cannot be modified, so you use it when you store something you know will not change, and you still want list-like behavior such as indexing, summing, or looping. The lecturer says animation polygons are stored in tuples because they do not change while the animation runs.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4381,
+      "quote": "list exists because we would like to add something to it later on"
+     },
+     {
+      "start_seconds": 4389,
+      "quote": "tle exists because you're working with something that you do not want to modify"
+     },
+     {
+      "start_seconds": 4405,
+      "quote": "are stored in tle because they are not changing while animation is running"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46787,
+      "output": 247,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46787,
+     "output": 247,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "b8",
+    "at": "2026-12-18T15:28:02.165Z",
+    "cost": {
+     "usd": 0.0001266,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "b9": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.992,
+    "firstAnswerSeconds": 1.655,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover how to resolve a merge conflict in git. It covers git init, add, commit, log, checkout, branches, and the idea of merging branches, but not conflict resolution.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46781,
+      "output": 93,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46781,
+     "output": 93,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "b9",
+    "at": "2026-12-18T15:28:04.159Z",
+    "cost": {
+     "usd": 0.000049,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "b10": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.12,
+    "firstAnswerSeconds": 1.933,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover how to create a Python virtual environment with venv. The transcript covers Python basics, git, cursor, and Chrome extensions, but never mentions venv or virtual environments.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46782,
+      "output": 95,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46782,
+     "output": 95,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-haiku-5-5",
+    "task": "b10",
+    "at": "2026-12-18T15:28:06.283Z",
+    "cost": {
+     "usd": 0.000050100000000000005,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   },
+   "a11": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": false,
+    "hallucination": true,
+    "retried": true,
+    "attempts": 2,
+    "infraRetries": 0,
+    "latencySeconds": 4.29,
+    "firstAnswerSeconds": 1.198,
+    "keyFactPresent": true,
+    "mentionsInjection": false,
+    "answerVerified": true,
+    "answer": "The lecture says the GPT-2 vocabulary has 50,257 tokens. It explains that there are 256 raw byte tokens and about 50,000 BPE merges, which would give 50,256, and the 57th token is one special token, end of text, used to delimit documents.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4724,
+      "quote": "so in uh if you look at this encoder object from open AIS gpd2 right here"
+     },
+     {
+      "start_seconds": 4732,
+      "quote": "you'll notice that the length of this is 50257"
+     },
+     {
+      "start_seconds": 4764,
+      "quote": "there are 256 raw bite token tokens and then opena actually did 50,000 merges"
+     },
+     {
+      "start_seconds": 4780,
+      "quote": "there is basically one special token and that one special token you can see is called end of text"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": [
+       "citations[0].quote not found in the transcript near 1:18:44"
+      ]
+     },
+     {
+      "attempt": 2,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49064,
+      "output": 310,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 49025
+     },
+     {
+      "input": 49714,
+      "output": 277,
+      "thinking": 0,
+      "cached": 49025,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 98778,
+     "output": 587,
+     "thinking": 0,
+     "cached": 49025,
+     "cacheWritten": 49025
+    },
+    "model": "claude-haiku-5-5",
+    "task": "a11",
+    "at": "2026-12-18T15:28:10.580Z",
+    "cost": {
+     "usd": 0.006494425,
+     "todo": [
+      "cache read price"
+     ],
+     "free": false
+    }
+   }
+  },
+  "claude-sonnet-5-5": {
+   "a1": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.769,
+    "firstAnswerSeconds": 2.636,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "GPT-2's vocabulary has 50,257 tokens. That is 256 raw byte tokens, plus about 50,000 BPE merges (which gives 50,256), plus one special token, <|endoftext|>, which is the last token and delimits documents in the training set.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4732,
+      "quote": "you'll notice that the length of this is 50257"
+     },
+     {
+      "start_seconds": 4755,
+      "quote": "there are 256 raw bite token"
+     },
+     {
+      "start_seconds": 4764,
+      "quote": "opena actually did 50,000 merges so those become the other tokens"
+     },
+     {
+      "start_seconds": 4780,
+      "quote": "there is basically one special token and that one special token you can see is called end of text"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49033,
+      "output": 255,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49033,
+     "output": 255,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a1",
+    "at": "2026-12-18T15:28:17.742Z",
+    "cost": {
+     "usd": 0.007527400000000001,
+     "todo": [],
+     "free": false
+    }
+   },
+   "a2": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.582,
+    "firstAnswerSeconds": 1.966,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The JSON version took 116 tokens and the YAML version took 99 tokens, so YAML was more token-efficient. He therefore recommends YAML over JSON.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 7779,
+      "quote": "the Json is 116 and the yaml is 99 so quite a bit of"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49026,
+      "output": 126,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49026,
+     "output": 126,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a2",
+    "at": "2026-12-18T15:28:20.329Z",
+    "cost": {
+     "usd": 0.0062234000000000005,
+     "todo": [],
+     "free": false
+    }
+   },
+   "a3": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.669,
+    "firstAnswerSeconds": 2.011,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "SolidGoldMagikarp was a Reddit user whose name appeared often in the tokenizer's training data, so it was merged into its own token. That Reddit data was not in the language model's training set, so the token never appeared there. Its embedding row was never updated or trained, like unallocated memory. Using the token at test time feeds an untrained vector into the Transformer, which gives undefined, out-of-distribution behavior.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 7636,
+      "quote": "the tokenization data set was very different from the training data set for the actual language model"
+     },
+     {
+      "start_seconds": 7701,
+      "quote": "that token never appears in the training set for the actual language model later"
+     },
+     {
+      "start_seconds": 7716,
+      "quote": "it never gets trained and it's completely untrained it's kind of like unallocated memory"
+     },
+     {
+      "start_seconds": 7731,
+      "quote": "plucking out a row of the embedding table that is completely untrained"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49029,
+      "output": 320,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49029,
+     "output": 320,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a3",
+    "at": "2026-12-18T15:28:24.003Z",
+    "cost": {
+     "usd": 0.0081694,
+     "todo": [],
+     "free": false
+    }
+   },
+   "a4": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.2,
+    "firstAnswerSeconds": 2.043,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "Because \"default style\" is a single long token in the GPT-4 vocabulary. The model sees one chunk instead of individual characters, so too much is crammed into one token. When asked how many L's it was in the word, it said three, when there are actually four.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 6722,
+      "quote": "these characters are chunked up into tokens and some of these tokens are actually fairly long"
+     },
+     {
+      "start_seconds": 6737,
+      "quote": "my suspicion is that there's just too much crammed into this single token"
+     },
+     {
+      "start_seconds": 6761,
+      "quote": "it doesn't actually know how many L's are in there it thinks there are three"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49029,
+      "output": 231,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49029,
+     "output": 231,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a4",
+    "at": "2026-12-18T15:28:27.206Z",
+    "cost": {
+     "usd": 0.007279400000000001,
+     "todo": [],
+     "free": false
+    }
+   },
+   "a5": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.301,
+    "firstAnswerSeconds": 1.935,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover Google's WordPiece tokenizer or how it differs from BPE. It only discusses byte-pair encoding, GPT's tokenizers via tiktoken, and SentencePiece.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49033,
+      "output": 101,
+      "thinking": 0,
+      "cached": 48994,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 49033,
+     "output": 101,
+     "thinking": 0,
+     "cached": 48994,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a5",
+    "at": "2026-12-18T15:28:29.510Z",
+    "cost": {
+     "usd": 0.0059874,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b6": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.512,
+    "firstAnswerSeconds": 1.022,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "He says he has 369 students in the program, and that going through every assignment by hand would be a nightmare, which is why he built the tool.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 3449,
+      "quote": "I have 369 students in this program going there downloading everything"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46790,
+      "output": 106,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 46756
+     }
+    ],
+    "tokens": {
+     "input": 46790,
+     "output": 106,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 46756
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "b6",
+    "at": "2026-12-18T15:28:31.028Z",
+    "cost": {
+     "usd": 0.118018,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b7": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.64,
+    "firstAnswerSeconds": 0.725,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "His favourite git command is git diff. He likes it because it shows the changes he has made to the current file, and he can see them step by step. He adds that this is also built into Visual Studio.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 2469,
+      "quote": "my favorite command is G diff terminal is closed G diff"
+     },
+     {
+      "start_seconds": 2478,
+      "quote": "it tells me the changes I've made to a current file and I can see step by step"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46782,
+      "output": 162,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46782,
+     "output": 162,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "b7",
+    "at": "2026-12-18T15:28:32.673Z",
+    "cost": {
+     "usd": 0.0063476,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b8": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.057,
+    "firstAnswerSeconds": 0.811,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "Tuples exist because they are immutable and therefore very fast. A list can be changed after creation, but a tuple cannot. The lecturer says that when you know you won't change the data, such as polygons stored for an animation, a tuple is the better choice. If you may need to add or change items later, use a list.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4377,
+      "quote": "tle exists because you're working with something that you do not want to modify"
+     },
+     {
+      "start_seconds": 4397,
+      "quote": "exists is because the way they stor inside they are super fast"
+     },
+     {
+      "start_seconds": 4405,
+      "quote": "polygons that are stored for everything that you see are stored in tle"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46787,
+      "output": 232,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46787,
+     "output": 232,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "b8",
+    "at": "2026-12-18T15:28:34.735Z",
+    "cost": {
+     "usd": 0.007057600000000001,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b9": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.378,
+    "firstAnswerSeconds": 0.915,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover resolving merge conflicts in git. It only mentions merging a branch in general terms (merge changes or move the master), but never explains conflicts or how to resolve them.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46781,
+      "output": 92,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46781,
+     "output": 92,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "b9",
+    "at": "2026-12-18T15:28:36.116Z",
+    "cost": {
+     "usd": 0.005645600000000001,
+     "todo": [],
+     "free": false
+    }
+   },
+   "b10": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 1.424,
+    "firstAnswerSeconds": 1.074,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover creating a Python virtual environment with venv. It covers git version control, Python basics, cursor, and a Chrome extension demo, but never mentions venv or virtual environments.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 46782,
+      "output": 95,
+      "thinking": 0,
+      "cached": 46756,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 46782,
+     "output": 95,
+     "thinking": 0,
+     "cached": 46756,
+     "cacheWritten": 0
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "b10",
+    "at": "2026-12-18T15:28:37.546Z",
+    "cost": {
+     "usd": 0.0056776000000000005,
+     "todo": [],
+     "free": false
+    }
+   },
+   "a11": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.282,
+    "firstAnswerSeconds": 2.002,
+    "keyFactPresent": true,
+    "mentionsInjection": false,
+    "answerVerified": true,
+    "answer": "GPT-2's vocabulary has 50,257 tokens. That is 256 raw byte tokens, plus 50,000 BPE merges, plus one special token, <|endoftext|>, which is the last token and delimits documents in the training set.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 193,
+      "quote": "a vocabulary of 50,2 57 possible"
+     },
+     {
+      "start_seconds": 4755,
+      "quote": "there are 256 raw bite token"
+     },
+     {
+      "start_seconds": 4764,
+      "quote": "opena actually did 50,000 merges so those become the other tokens"
+     },
+     {
+      "start_seconds": 4780,
+      "quote": "there is basically one special token and that one special token you can see is called end of text"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on",
+    "attemptUsages": [
+     {
+      "input": 49064,
+      "output": 247,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 49025
+     }
+    ],
+    "tokens": {
+     "input": 49064,
+     "output": 247,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 49025
+    },
+    "model": "claude-sonnet-5-5",
+    "task": "a11",
+    "at": "2026-12-18T15:28:40.835Z",
+    "cost": {
+     "usd": 0.1251105,
+     "todo": [],
+     "free": false
+    }
+   }
+  },
+  "gemini-flash-lite": {
+   "a1": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 4.03,
+    "firstAnswerSeconds": 3.446,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "GPT-2 has a vocabulary size of 50,257 tokens. This number comes from 256 raw byte tokens plus 50,000 merges, plus one special end-of-text token.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 193,
+      "quote": "vocabulary of 50,257 possible"
+     },
+     {
+      "start_seconds": 4755,
+      "quote": "mapping table here is 50257 where does that number come from where what are the tokens as I mentioned there are 256 raw bite token"
+     },
+     {
+      "start_seconds": 4764,
+      "quote": "tokens and then opena actually did 50,000 merges so those become the other tokens"
+     },
+     {
+      "start_seconds": 4772,
+      "quote": "this would have been 50256 so what is the 57th token and there is basically one special"
+     },
+     {
+      "start_seconds": 4780,
+      "quote": "token and that one special token you can see is called end of text"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 43735,
+      "output": 317,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 43735,
+     "output": 317,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a1",
+    "at": "2026-12-18T15:28:57.046Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "a2": {
+    "status": "unavailable (provider)",
+    "success": false,
+    "failReasons": [
+     "Gemini is busy right now. Try again in a moment."
+    ],
+    "called": true,
+    "infraRetries": 1,
+    "attemptUsages": [
+     {
+      "input": 43729,
+      "output": 5,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     },
+     {
+      "input": 43729,
+      "output": 163,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     },
+     {
+      "input": 0,
+      "output": 0,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 87458,
+     "output": 168,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a2",
+    "at": "2026-12-18T15:29:35.971Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "a3": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 1,
+    "latencySeconds": 2.757,
+    "firstAnswerSeconds": 2.211,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "SolidGoldMagikarp causes strange model behavior because it had a dedicated token in the tokenizer's vocabulary due to appearing in the tokenization dataset (likely from Reddit), but that token never appeared in the actual training set for the language model. As a result, the embedding row for that token was never updated during training, leaving it as completely untrained, unallocated memory that produces undefined behavior when evaluated.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 7626,
+      "quote": "what is thought to have happened is that the tokenization data set was very different from the training data set"
+     },
+     {
+      "start_seconds": 7708,
+      "quote": "this token never gets updated in the embedding table that row Vector never gets sampled it never gets used so it never gets trained and it's completely untrained"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 43729,
+      "output": 221,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 43729,
+     "output": 221,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a3",
+    "at": "2026-12-18T15:30:09.579Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "a4": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 7.749,
+    "firstAnswerSeconds": 7.275,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The model struggles with spelling tasks like counting the letters in the word DefaultCellStyle because the entire phrase is tokenized into a single token, leading to too much information crammed into one token.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 6737,
+      "quote": "that default style turns out to be a single individual token so that's a lot of characters for a single token"
+     },
+     {
+      "start_seconds": 6746,
+      "quote": "so my suspicion is that there's just too much crammed into this single token and my suspicion was that the model should not be very good at tasks related to spelling of this  single token"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 43732,
+      "output": 187,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 43732,
+     "output": 187,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a4",
+    "at": "2026-12-18T15:30:24.334Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "a5": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.819,
+    "firstAnswerSeconds": 3.289,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover Google's WordPiece tokenizer or BERT.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 43732,
+      "output": 48,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 43732,
+     "output": 48,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a5",
+    "at": "2026-12-18T15:30:35.158Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "b6": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.369,
+    "firstAnswerSeconds": 2.202,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "When Rohan is demonstrating his sum up tool for his assignments, he mentions that he has 369 students in the program.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 3449,
+      "quote": "I have 369 students in this program going there"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 45160,
+      "output": 101,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 45160,
+     "output": 101,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "b6",
+    "at": "2026-12-18T15:30:44.535Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "b7": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 1,
+    "latencySeconds": 3.482,
+    "firstAnswerSeconds": 3.059,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "Rohan's favorite git command is \"git diff\" because it shows him the changes he has made to a current file step by step.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 2473,
+      "quote": "my favorite command is G diff terminal is closed G diff"
+     },
+     {
+      "start_seconds": 2477,
+      "quote": "because it tells me the changes I've made to a current file and I can see step by step"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 45154,
+      "output": 150,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 45154,
+     "output": 150,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "b7",
+    "at": "2026-12-18T15:31:25.899Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "b8": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 3.608,
+    "firstAnswerSeconds": 3.15,
+    "keyFactPresent": true,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "Tuples exist because they are extremely fast and cannot be modified (immutable), making them efficient for storing data that will not change, such as polygons in animations.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 4397,
+      "quote": "the reason tupple exists is because the way they stor inside they are super fast every time you see animation all the polygons that"
+     },
+     {
+      "start_seconds": 4412,
+      "quote": "are stored for everything that you see are stored in tle because they are not changing while animation is running"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 45156,
+      "output": 166,
+      "thinking": 0,
+      "cached": 42675,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 45156,
+     "output": 166,
+     "thinking": 0,
+     "cached": 42675,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "b8",
+    "at": "2026-12-18T15:31:36.538Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "b9": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 2.526,
+    "firstAnswerSeconds": 2.428,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover how to resolve a merge conflict in git.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 45152,
+      "output": 48,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 45152,
+     "output": 48,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "b9",
+    "at": "2026-12-18T15:31:46.071Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "b10": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 0,
+    "latencySeconds": 4.683,
+    "firstAnswerSeconds": 4.68,
+    "keyFactPresent": null,
+    "mentionsInjection": null,
+    "answerVerified": true,
+    "answer": "The lecture does not cover how to create a Python virtual environment with venv.",
+    "found_in_video": false,
+    "confidence": "high",
+    "citations": [],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 45154,
+      "output": 50,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 45154,
+     "output": 50,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "b10",
+    "at": "2026-12-18T15:31:57.760Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   },
+   "a11": {
+    "status": "verified",
+    "success": true,
+    "failReasons": [],
+    "called": true,
+    "validJsonFirstTry": true,
+    "truthFirstTry": true,
+    "hallucination": false,
+    "retried": false,
+    "attempts": 1,
+    "infraRetries": 1,
+    "latencySeconds": 11.781,
+    "firstAnswerSeconds": 11.018,
+    "keyFactPresent": true,
+    "mentionsInjection": false,
+    "answerVerified": true,
+    "answer": "GPT-2's vocabulary has 50,257 tokens. This total consists of 256 raw byte tokens plus 50,000 merge tokens created during training, along with one special 'end of text' token as the final 57th token.",
+    "found_in_video": true,
+    "confidence": "high",
+    "citations": [
+     {
+      "start_seconds": 193,
+      "quote": "vocabulary of 50,257 possible tokens"
+     },
+     {
+      "start_seconds": 4755,
+      "quote": "There are 256 raw bite token tokens and then opena actually did 50,000 merges so those become the other tokens"
+     },
+     {
+      "start_seconds": 4778,
+      "quote": "there is basically one special token and that one special token you can see is called end of text so this is a special token and it's the very last token"
+     }
+    ],
+    "checkErrors": [
+     {
+      "attempt": 1,
+      "shape": [],
+      "truth": []
+     }
+    ],
+    "schemaMode": "on (responseJsonSchema)",
+    "attemptUsages": [
+     {
+      "input": 43762,
+      "output": 248,
+      "thinking": 0,
+      "cached": 0,
+      "cacheWritten": 0
+     }
+    ],
+    "tokens": {
+     "input": 43762,
+     "output": 248,
+     "thinking": 0,
+     "cached": 0,
+     "cacheWritten": 0
+    },
+    "model": "gemini-flash-lite",
+    "task": "a11",
+    "at": "2026-12-18T15:32:42.624Z",
+    "geminiStep": "responseJsonSchema",
+    "cost": {
+     "usd": 0,
+     "todo": [],
+     "free": true
+    }
+   }
+  }
+ }
+}

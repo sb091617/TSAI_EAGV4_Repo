@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+bench/transcripts/
+bench/dry-run/
+bench/results-smoke.*
+*.pdf
+*.docx
+*.pptx
+*.mp4
+*.mp3
+*.srt
+*.vtt
+.claude/
+settings.local.json
